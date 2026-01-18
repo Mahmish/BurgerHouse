@@ -1,0 +1,1119 @@
+body, html{
+    overflow-x: hidden;
+}
+/* -------------------------------header---------------------------------------- */
+.bg-image{
+    position: relative;
+    background-image: url(./images/background-design.jpg);
+    height: 100vh;
+    width: 100%;
+}
+.logo img{
+    width: 263px;
+    height: 58px;
+}
+.express-delivery img{
+    width: 41px;
+    height: 33px;
+}
+.express-delivery span{
+    color: #3d2514;
+    font-family: "Montserrat", sans-serif;
+    font-size: 16.67px;
+    font-weight: bold;
+}
+.express-delivery {
+    position: relative;
+    z-index: 1;
+}
+.menu ul{
+    list-style: none;
+    font-family: "Bebas Neue", sans-serif;
+    font-size: 20.83px;
+    font-weight: bold;
+    display: flex;
+    justify-content: space-between;
+}
+.menu ul li{
+    letter-spacing: 5px;
+    z-index: 10;
+
+}
+.menu ul li a{
+    text-decoration: none;
+    color: #3d2514;
+
+}
+
+/* ------------------------------------buger image---------------------------------- */
+.glow img{
+    position: absolute;
+    top: 1%;
+    right: 0;
+
+}
+.french-fries{
+    position: absolute;
+    bottom: 22%;
+    right: 32%;
+}
+.drinks{
+    position: absolute;
+    bottom: 10%;
+    right: 10%;
+}
+.burger{
+    position: absolute;
+    bottom: 8%;
+    right: 15%;
+}
+.Shadow-drinks{
+    position: absolute;
+    bottom: 4%;
+    right: 4%;
+}
+.shadow2{
+    position: absolute;
+    bottom: 2%;
+    right: 13%;
+}
+.offer-tag{
+    position: absolute;
+    bottom: 4%;
+    color: white;
+    background-color: #bf2222;
+    padding: 30px 30px;
+    right: 39%;
+    border-radius: 50%;
+    outline: 4px dashed white;
+    outline-offset: -15px; 
+}
+.offer-tag span{
+    font-size: 30.37px;
+    line-height: 1.0;
+}
+.offer-tag .only{
+    font-size: 33.4px;
+    text-transform: uppercase;
+}
+.offer-tag span strong{
+    font-size: 69.84px;
+}
+
+/* -------------------TITLE-CONTENT----------------------- */
+.title-content {
+    padding-top: 22%;
+    top: 30%;
+    color: #3d2514;
+}
+.title-content h3{
+    display: inline-block;
+    font-size: 23.65px;
+    font-family: "Bebas Neue", sans-serif;
+    border: 2px dashed #3d2514;
+    padding: 0 10px;
+}
+.title-content h1{
+    font-size: 114.3px;
+    font-family: "Alfa Slab One", serif;
+}
+.title-content h2{
+    font-size: 56.49px;
+    font-family: "Alfa Slab One", serif;
+}
+
+/* ------------------------2 page-------------------------------- */
+.try-it-today{
+    padding-top: 50px;
+}
+.burger-1{
+    position: relative;
+}
+.burger-1 img{
+    height: 420px;
+    width: 620px;
+}
+.burger-1-content{
+    position: absolute;
+    top: 5%;
+    left: 5%;
+}
+.burger-1 h4{
+    font-family: "Bebas Neue", sans-serif;
+    font-size: 25px;
+    margin-bottom: 0;
+
+}
+.burger-1 h3{
+    font-family: "Bebas Neue", sans-serif;
+    font-size: 41.67px;
+    margin: 0;
+}
+.burger-2{
+    position: relative;
+}
+.burger-2-content{
+    position: absolute;
+    top: 10%;
+    left: 5%;
+}
+.burger-2 h4{
+    font-family: "Bebas Neue", sans-serif;
+    font-size: 25px;
+    margin-bottom: 0;
+
+}
+.burger-2 h3{
+    font-family: "Bebas Neue", sans-serif;
+    font-size: 41.67px;
+    margin: 0;
+    line-height: 35px;
+}
+.burger-2 img{
+    margin-bottom: 36px;
+    height: 192px;
+    width: 100%;
+}
+.burger-3{
+    position: relative;
+}
+.burger-3-content{
+    position: absolute;
+    top: 10%;
+    left: 5%;
+}
+.burger-3 h4{
+    font-family: "Bebas Neue", sans-serif;
+    font-size: 25px;
+    margin-bottom: 0;
+}
+.burger-3 h3{
+    font-family: "Bebas Neue", sans-serif;
+    font-size: 41.67px;
+    margin: 0;
+}
+.burger-3 img{
+    height: 192px;
+    width: 100%;
+}
+.always-taste-burger a{
+    text-decoration: none;
+    color: #3d2514;
+    background-color: #ffc045;
+    font-family: "Bebas Neue", sans-serif;
+    font-size: 25px;
+    text-transform: uppercase;
+    padding: 10px 20px;
+}
+.always-taste-burger{
+    margin: 50px 0 20px 0;
+
+}
+
+/* --------------------------3page---------------------------- */
+.choose-and-enjoy{
+    padding: 50px 0 100px 0;
+}
+.choose-and-enjoy h2{
+    font-size: 50px;
+    font-family: "Alfa Slab One", serif;
+    color: #3d2514;
+}
+.choose-and-enjoy p {
+    font-size: 16.67px;
+    font-family: "Montserrat", sans-serif;
+    color: #3d2514;
+    margin: 0 6%;
+}
+.choose-burger1 img{
+    position: relative;
+    height: 271px;
+}
+.shadowburger1 img{
+    position: absolute;
+    height: 55px;
+    width: 536px;
+    left: 5%;
+}
+.choose-burger2 img{
+    position: relative;
+    height: 271px;
+}
+.shadowburger2 img{
+    position: absolute;
+    height: 55px;
+    width: 536px;
+    left: 33%;
+}
+.choose-burger3 img{
+    position: relative;
+    height: 271px;
+}
+.shadowburger3 img{
+    position: absolute;
+    height: 55px;
+    width: 536px;
+    right: 0;
+}
+.choose-burger-content{
+    padding-top: 70px;
+    color: #3d2514;
+
+}
+.choose-burger-content h4{
+    font-family: "Bebas Neue", sans-serif;
+    font-size: 37.5px;
+}
+.choose-burger-content p{
+    font-family: "Montserrat", sans-serif;
+    font-size: 16.67px;
+    padding-bottom: 30px
+}
+.choose-btn a{
+    background-color: #bf2222;
+    color: white;
+    padding: 15px 35px;
+    text-decoration: none;
+    font-size: 16.67px;
+    font-family: "Alfa Slab One", serif;
+}
+.discover .container{
+    background-color: white;
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.2);
+}
+.discover-image img{
+    height: 440px;
+    width: 100%;
+}
+.discover-image{
+    margin: 20px;
+}
+.discover-content{
+    padding: 50px 0 30px 30px;
+}
+.discover-content span{
+    font-family: "Bebas Neue", sans-serif;
+    font-size: 29.17px;
+    color: #646464;
+}
+.discover-content h4{
+    font-family: "Alfa Slab One", serif;
+    font-size: 41.67px;
+    color: #3d2514;
+}
+.discover-content p{
+    padding: 20px 0;
+    font-family: "Montserrat", sans-serif;
+    font-size: 20.83px;
+    line-height: 35px;
+}
+.fa-solid{
+    color: #646464;
+}
+.eclipse1{
+    color: #ffc045;
+}
+.reservation-content{
+    padding: 100px 0;
+    color: #3d2514;
+}
+.reservation-content h4{
+    font-family: "Bebas Neue", sans-serif;
+    font-size: 20.17px;
+}
+.reservation-content h2{
+    font-family: "Alfa Slab One", serif;
+    font-size: 50px;
+}
+.book-your-table .form-control{
+    padding: 13px 20px;
+}
+.book-your-table input{
+    font-family: "Bebas Neue", sans-serif;
+    font-size: 20.83px;
+}
+.book-your-table {
+    width: 60%;
+    margin: 0 auto;
+    padding-bottom: 10%;
+}
+.reservation{
+    position: relative;
+}
+.burger1 img{
+    position: absolute;
+    top: 0;
+    left: 0;
+}
+.bottle img{
+    position: absolute;
+    top: 35%;
+    left: 5%;
+}
+.burger-plate img{
+    position: absolute;
+    right: 0;
+    top: 35%;
+}
+.col a{
+    background-color: #bf2222;
+    color: white;
+    padding: 15px 35px;
+    text-decoration: none;
+    font-size: 16.67px;
+    font-family: "Alfa Slab One", serif;
+}
+.footer {
+    background-image: url(./images/footer-image.jpg);
+    width: 95%;
+    margin: 40px auto;
+    height: 525px;
+    background-size: cover;
+    background-repeat: no-repeat;
+    padding-top: 50px;
+
+}
+.logo-section img{
+    height: 90px;
+    width: 409px;
+    margin-bottom: 50px;
+}
+.logo-section p{
+    font-family: "Montserrat", sans-serif;
+    font-size: 16.67px;
+    margin-right: 50px;
+    margin-bottom: 0;
+    line-height: 30px;
+}
+.copyright{
+    padding-top: 22%;
+}
+.bottom-icons{
+    padding-top: 22%;
+}
+.bottom-icons i {
+    margin: 0 10px;
+    padding: 8px 10px;
+    width: 40px;
+    text-align: center;
+    align-items: center;
+    height: 40px;
+    background-color: white;
+    color: black;
+    border-radius: 50%;
+    font-size: 25px;
+}
+.icon-section{
+    display: flex;
+    justify-content: center;
+    padding-top: 25%;
+
+}
+.icon-section span{
+    font-family: "Bebas Neue", sans-serif;
+    font-size: 20.83px;
+}
+.icon-section i {
+    font-size: 25px;
+    color: white;
+    margin-right: 30px;
+}
+.location{
+    padding-bottom: 10px;
+}
+
+/* col  */
+@media (min-width: 0px) and (max-width: 576px){
+    /* logo  */
+    .logo img {
+    width: 165px;
+    height: 50px;
+    object-fit: contain;
+    }
+    .express-delivery span {
+    font-size: 13.67px;
+    }
+    .menu ul {
+    font-size: 14.83px;
+    padding-left: 0;
+    }
+    /* banner */
+    .title-content h3 {
+    font-size: 16.65px;
+    }
+    .bg-image {
+        height: 150vh;
+    }
+    .glow img {
+    top: 42%;
+    }
+    .burger {
+        right: 0;
+        width: 100%;
+    }
+    .burger img{
+        width: 90%;
+    }
+    .drinks {
+        right: -57%;
+        width: 100%;
+    }
+    .drinks img{
+    width: 40%;
+    }
+    .french-fries {
+        bottom: 17%;
+        right: 68px;
+        width: 100%;
+    }
+    .french-fries img {
+        width: 65%;
+    }
+    .offer-tag span strong {
+    font-size: 35.84px;
+    }
+    .offer-tag .only {
+    font-size: 19.4px;
+    }
+    .offer-tag {
+    right: 60%;
+    }
+    .title-content h1 {
+        font-size: 65.3px;
+    }
+    .title-content h2 {
+    font-size: 40.49px;
+    }
+    /* burger  */
+    .burger-1 img {
+        height: 290px;
+        width: 90%;
+        margin-bottom: 20px;
+        margin-left: 25px;
+    }
+    .burger-1-content {
+    left: 12%;
+    }
+    .burger-2{
+        width: 90%;
+        margin-left: 25px;
+    }
+    .burger-2-content{
+    left: 12%;
+    }
+    .burger-3-content{
+    left: 12%;
+    }
+    .burger-3{
+        width: 90%;
+        margin-left: 25px;
+    }
+    /* choose and  enjoy  */
+    .choose-and-enjoy h2 {
+    font-size: 35px;
+    }
+    .choose-and-enjoy p {
+    font-size: 12.67px;
+    margin: 0;
+    }
+    .choose-burger1 {
+    margin-bottom: 60px;
+    }
+    .choose-burger2 {
+    margin-bottom: 60px;
+    }
+    .shadowburger1 img {
+        position: relative;
+        left: 5%;
+        width: 85%;
+    }
+    .shadowburger2 img {
+    position: relative;
+    width: 80%;
+    left: 1%;
+    }
+    .shadowburger3 img {
+    position: relative;
+    height: 55px;
+    width: 80%;
+    right: -22px;
+    }
+    /* discover  */
+    section.discover {
+    width: 95%;
+    margin: 0 auto;
+    }
+    .discover-content h4 {
+    font-size: 26.67px;
+    }
+    .discover-content p {
+    font-size: 13.83px;
+    line-height: 24px;
+    padding: 5px 0;
+    }
+    .discover-image img {
+    height: 201px;
+    object-fit: contain;
+    }
+    /* book your table  */
+    .burger1 img {
+    width: 35%;
+    }
+    .burger-plate img {
+    width: 23%;
+    right: -35px;
+    top: 72%;
+    }
+    .bottle img {
+    width: 28%;
+    left: -40px;
+    }
+    .col a {
+    font-size: 10.67px;
+    }
+    .reservation-content h2 {
+    font-size: 30px;
+    }
+    .book-your-table input {
+    font-size: 15.83px;
+    }
+    .reservation-content {
+    padding: 100px 0 30px;
+    }
+    .book-your-table {
+    width: 80%;
+    }
+    /* foooter  */
+    .logo-section img {
+    height: 70px;
+    width: 220px;
+    margin-bottom: 10px;
+    object-fit: contain;
+    }
+    .icon-section {
+    justify-content: start;
+    padding-top: 9%;
+    }
+    .bottom-icons {
+    padding-top: 3%;
+    }
+    .copyright{
+        padding-top: 22%;
+        font-size: 12px;
+    }
+    .footer{
+        height: 555px;
+    }
+    .bottom-icons i {
+    padding: 8px 6px;
+    width: 30px;
+    height: 30px;
+    font-size: 19px;
+    }
+    .logo-section p {
+    font-size: 14.67px;
+    margin-right: 0;
+    }
+    .footer {
+    margin: 18px auto;
+    }
+}
+/* sm  */
+@media (min-width: 576px) and (max-width: 786px){
+    /* logo  */
+    .logo img {
+    width: 165px;
+    height: 50px;
+    object-fit: contain;
+    }
+    .express-delivery span {
+    font-size: 10.67px;
+    }
+    /* banner */
+    .bg-image {
+    height: 188vh;
+    }
+    .glow img {
+    top: 42%;
+    }
+    .burger {
+    right: 25%;
+    }
+    .drinks {
+    right: 15%;
+    }
+    .french-fries {
+    position: absolute;
+    bottom: 17%;
+    right: 62%;
+    }
+    .offer-tag {
+    right: 65%;
+    }
+    .title-content h1 {
+    font-size: 87.3px;
+    }
+    /* burger  */
+    .burger-1 img {
+        height: 290px;
+        width: 90%;
+        margin-bottom: 20px;
+        margin-left: 25px;
+    }
+    .burger-1-content {
+    left: 12%;
+    }
+    .burger-2{
+        width: 90%;
+        margin-left: 25px;
+    }
+    .burger-2-content{
+    left: 12%;
+    }
+    .burger-3-content{
+    left: 12%;
+    }
+    .burger-3{
+        width: 90%;
+        margin-left: 25px;
+    }
+    /* choose and  enjoy  */
+    .choose-and-enjoy h2 {
+    font-size: 35px;
+    }
+    .choose-and-enjoy p {
+    font-size: 12.67px;
+    margin: 0;
+    }
+    .choose-burger1 {
+    margin-bottom: 60px;
+    }
+    .choose-burger2 {
+    margin-bottom: 60px;
+    }
+    .shadowburger1 img {
+        position: relative;
+        left: 5%;
+        width: 85%;
+    }
+    .shadowburger2 img {
+    position: relative;
+    width: 80%;
+    left: 1%;
+    }
+    .shadowburger3 img {
+    position: relative;
+    height: 55px;
+    width: 80%;
+    right: -22px;
+    }
+    /* discover  */
+    section.discover {
+    width: 95%;
+    margin: 0 auto;
+    }
+    .discover-content h4 {
+    font-size: 26.67px;
+    }
+    .discover-content p {
+    font-size: 13.83px;
+    line-height: 24px;
+    padding: 5px 0;
+    }
+    .discover-image img {
+    height: 201px;
+    object-fit: cover;
+    }
+    /* book your table  */
+    .burger1 img {
+    width: 35%;
+    }
+    .burger-plate img {
+    width: 23%;
+    right: -35px;
+    top: 72%;
+    }
+    .bottle img {
+    width: 28%;
+    left: -40px;
+    }
+    .col a {
+    font-size: 10.67px;
+    }
+    .reservation-content h2 {
+    font-size: 30px;
+    }
+    .book-your-table input {
+    font-size: 15.83px;
+    }
+    .reservation-content {
+    padding: 100px 0 30px;
+    }
+    .book-your-table {
+    width: 80%;
+    }
+    /* foooter  */
+    .logo-section img {
+    height: 70px;
+    width: 220px;
+    margin-bottom: 10px;
+    object-fit: contain;
+    }
+    .icon-section {
+    justify-content: start;
+    padding-top: 9%;
+    }
+    .bottom-icons {
+    padding-top: 3%;
+    }
+    .copyright{
+        padding-top: 22%;
+        font-size: 12px;
+    }
+    .footer{
+        height: 555px;
+    }
+    .bottom-icons i {
+    padding: 8px 6px;
+    width: 30px;
+    height: 30px;
+    font-size: 19px;
+    }
+    .logo-section p {
+    font-size: 14.67px;
+    margin-right: 0;
+    }
+    .footer {
+    margin: 18px auto;
+    }
+    
+}
+/* md  */
+@media (min-width: 786px) and (max-width: 992px){
+    /* header  */
+    .express-delivery span {
+    font-size: 12.67px;
+    }
+    .menu ul {
+    font-size: 21.83px;
+    margin-bottom: 0;
+    padding-left: 0;
+    }
+    .logo img {
+    width: 210px;
+    height: 50px;
+    object-fit: contain;
+    }
+    .hbg-image {
+    height: 80vh;
+    }
+    /* banner  */
+    .burger {
+    width: 34%;
+    right: 10%;
+    bottom: 18%;
+    }
+    .burger img {
+    width: 100%;
+    }
+    .drinks {
+        width: 45%;
+        right: -235px;
+        bottom: 18%;
+    }
+    .drinks img{
+        width: 30%;
+    }
+    .french-fries {
+        right: 22%;
+        width: 35%;
+        bottom: 30%;
+    }
+    .Shadow-drinks {
+    bottom: 10%;
+    right: -3%;
+    }
+    .shadow2 {
+    bottom: 10%;
+    right: 3%;
+    }
+    .glow img {
+    top: 14%;
+    width: 100%;
+    right: -92px;
+    height: 300px;
+    }
+    .offer-tag span strong {
+    font-size: 50.84px;
+    }
+    .offer-tag .only {
+    font-size: 24.4px;
+    }
+     .offer-tag {
+        right: 34%;
+        bottom: 10%;
+    }
+    .french-fries img{
+        width: 75%;
+    }
+    .title-content h1 {
+    font-size: 62.3px;
+    }
+    .title-content h2 {
+    font-size: 35.49px;
+    }
+    .title-content {
+    padding-top: 60%;
+    }
+    .title-content h3 {
+    font-size: 15.65px;
+    }
+    /* burger  */
+    .burger-1 img {
+    height: 340px;
+    width: 100%;
+    object-fit: cover;
+    border-radius: 10px;
+    }
+    .burger-2 img {
+    height: 150px;
+    }
+    .burger-3 img {
+    height: 150px;
+    }
+    /* choose & enjoy  */
+    .choose-burger1 img {
+    width: 100%;
+    object-fit: contain;
+    }
+    .choose-burger2 img {
+    width: 100%;
+    object-fit: contain;
+    }
+    .choose-burger3 img {
+    width: 100%;
+    object-fit: contain;
+    }
+    .shadowburger1 img{
+        width: 40%;
+        left: 0;
+    }    
+    .choose-burger-content h4 {
+    font-size: 27.5px;
+    }
+    .choose-btn a {
+    padding: 15px 25px;
+    font-size: 12.67px;
+    }
+    .shadowburger2 img {
+        width: 45%;
+        left: 28%;
+    }
+    .shadowburger3 img {
+    width: 40%;
+    right: -25px;
+    }
+    .choose-and-enjoy p {
+        font-size: 11.67px;
+        margin: 0 0%;
+    }
+    /* upcoming events  */
+    .discover-content h4 {
+    font-size: 25.67px;
+    }
+    .discover-image img {
+    object-fit: cover;
+    }
+    .discover-content p {
+    font-size: 16.83px;
+    }
+    /* book your table  */
+    .burger-plate img {
+    top: 54%;
+    height: 400px;
+    }
+    .bottle img {
+    left: 0%;
+    }
+    .burger1 img {
+    width: 29%;
+    }
+    .book-your-table {
+    width: 70%;
+    }
+    /* footer  */
+    .copyright {
+    padding-top: 12%;
+    }
+    .bottom-icons{
+        padding-top: 12%;
+    }
+    .logo-section img {
+    height: 70px;
+    object-fit: contain;
+    width: 290px;
+    }
+    .logo-section p {
+    font-size: 15.67px;
+    margin-right: 0;
+    }
+    .footer {
+    margin: 25px auto;
+    height: 460px;
+    }
+}
+/* xl  */
+@media (min-width: 992px) and (max-width: 1200px){
+    /* header  */
+    .express-delivery span {
+    font-size: 12.67px;
+    }
+    .menu ul {
+    font-size: 18.83px;
+    margin-bottom: 0;
+    padding-left: 0;
+    }
+    .logo img {
+    width: 210px;
+    height: 50px;
+    object-fit: contain;
+    }
+    /* banner  */
+    .drinks img {
+    width: 80%;
+    }
+    .burger img{
+        width: 80%;
+    }
+    .french-fries img{
+        width: 80%;
+    }
+    .french-fries {
+    right: 27%;
+    }
+    .offer-tag span strong {
+    font-size: 51.84px;
+    }
+    .offer-tag{
+        right: 35%;
+    }
+    .burger {
+    right: 10%;
+    }
+    .title-content h1 {
+    font-size: 75.3px;
+    }
+    .title-content h2 {
+    font-size: 45.49px;
+    }
+    .title-content {
+    padding-top: 40%;
+    }
+    .title-content h3 {
+    font-size: 20.65px;
+    }
+    /* burger  */
+    .burger-1 img {
+    height: 340px;
+    width: 100%;
+    object-fit: cover;
+    border-radius: 10px;
+    }
+    .burger-2 img {
+    height: 150px;
+    }
+    .burger-3 img {
+    height: 150px;
+    }
+    /* choose & enjoy  */
+    .choose-burger1 img {
+    width: 100%;
+    }
+    .choose-burger2 img {
+    width: 100%;
+    }
+    .choose-burger3 img {
+    width: 100%;
+    }
+    .shadowburger1 img{
+        width: 40%;
+        left: 0;
+    }    
+    .shadowburger2 img {
+        width: 45%;
+        left: 28%;
+    }
+    .shadowburger3 img {
+    width: 40%;
+    right: -25px;
+    }
+    .choose-and-enjoy p {
+    font-size: 13.67px;
+    margin: 0 0%;
+    }
+    /* upcoming events  */
+    .discover-content h4 {
+    font-size: 35.67px;
+    }
+    .discover-image img {
+    object-fit: cover;
+    }
+    /* book your table  */
+    .burger-plate img {
+    top: 54%;
+    height: 400px;
+    }
+    .bottle img {
+    left: 0%;
+    }
+    .book-your-table {
+    width: 70%;
+    }
+}
+/* xxl  */
+@media (min-width: 1200px) and (max-width: 1400px){
+    /* banner  */
+    .title-content {
+    top: 40%;
+    }
+    .title-content h1 {
+    font-size: 98.3px;
+    }
+    .title-content h2 {
+    font-size: 50.49px;
+    }
+    .drinks img {
+    width: 80%;
+    }
+    .burger img{
+        width: 80%;
+    }
+    .french-fries img{
+        width: 80%;
+    }
+    .french-fries {
+    right: 27%;
+    }
+    .offer-tag span strong {
+    font-size: 51.84px;
+    }
+    .offer-tag{
+        right: 35%;
+    }
+    .burger {
+    right: 10%;
+    }
+    /* burger  */
+    .burger-1 img {
+    height: 340px;
+    width: 100%;
+    object-fit: cover;
+    border-radius: 10px;
+    }
+    .burger-2 img {
+    height: 150px;
+    }
+    .burger-3 img {
+    height: 150px;
+    }
+}
